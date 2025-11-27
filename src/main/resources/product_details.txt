@@ -1,0 +1,223 @@
+# Sample E-commerce Product Data
+
+---
+
+## 1. Title  
+UltraSlim 4K LED TV
+
+## Description  
+
+Experience breathtaking visuals with this 55-inch UltraSlim 4K LED TV. Its slim bezel design complements any living room, while HDR10+ support brings out vivid colors and deep blacks. Built-in smart platform lets you stream your favorite content in seconds.
+
+## Price  
+$599.99
+
+## Category  
+Electronics
+
+## Features  
+- 4K UHD resolution (3840×2160)  
+- HDR10+ compatibility  
+- Voice control via Alexa and Google Assistant  
+- Slim bezel, wall-mount ready  
+- Built-in streaming apps (Netflix, Prime Video, Hulu)
+
+---
+
+## 2. Title  
+Organic Cotton Crew Neck T-Shirt
+
+## Description  
+
+Stay comfortable and eco-friendly in this 100% organic cotton crew neck T-shirt. Its relaxed fit and breathable fabric keep you cool all day. Ethically sourced and available in multiple colors.
+
+## Price  
+$24.99
+
+## Category  
+Apparel
+
+## Features  
+- 100% GOTS-certified organic cotton  
+- Pre-shrunk and enzyme-washed  
+- Double-stitched neckline and hems  
+- Ethically manufactured in fair-trade facilities  
+- Available in S, M, L, XL, XXL
+
+---
+
+## 3. Title  
+Stainless Steel Chef’s Knife (8-inch)
+
+## Description  
+
+Master every cut with this professional 8-inch chef’s knife. Forged from high-carbon stainless steel, it offers razor-sharp precision and long-lasting edge retention. Ergonomic handle ensures a comfortable grip through hours of prep work.
+
+## Price  
+$89.50
+
+## Category  
+Home & Kitchen
+
+## Features  
+- High-carbon German stainless steel blade  
+- Ergonomic Pakkawood handle  
+- Full tang construction for balance  
+- Hand-polished edge for superior sharpness  
+- Protective blade guard included
+
+---
+
+## 4. Title  
+Bluetooth Noise-Cancelling Headphones
+
+## Description  
+
+Immerse yourself in pure sound with these over-ear Bluetooth headphones featuring active noise cancellation. Up to 30 hours of battery life, quick-charge support, and plush memory-foam ear cups for extended listening comfort.
+
+## Price  
+$149.00
+
+## Category  
+Audio & Accessories
+
+## Features  
+- Active noise-cancelling (ANC) technology  
+- 30-hour wireless playback  
+- Fast charge: 15 minutes for 5 hours  
+- Built-in microphone for hands-free calls  
+- Foldable design with travel pouch
+
+---
+
+## 5. Title  
+Adjustable Dumbbell Set (5–25 lbs)
+
+## Description  
+
+Save space and switch weights in seconds with this adjustable dumbbell set. Perfect for home gyms, it replaces multiple dumbbells, offering a smooth selector dial to set between 5 and 25 pounds per hand.
+
+## Price  
+$199.99
+
+## Category  
+Sports & Outdoors
+
+## Features  
+- Weight range: 5 to 25 lbs per dumbbell  
+- Easy-turn selector dial  
+- Durable, non-slip grip handles  
+- Space-saving single-rack design  
+- Heavy-duty construction for stability
+
+---
+
+## 6. Title  
+Scented Soy Wax Candle (Vanilla & Sandalwood)
+
+## Description  
+
+Create a calming atmosphere with this hand-poured soy wax candle. Infused with natural vanilla and sandalwood essential oils, it burns cleanly for up to 50 hours, filling your space with a warm, inviting aroma.
+
+## Price  
+$18.00
+
+## Category  
+Home Décor
+
+## Features  
+- 100% natural soy wax  
+- Lead-free cotton wick  
+- Phthalate-free fragrance oils  
+- Burn time up to 50 hours  
+- Reusable amber glass jar
+
+---
+
+## 7. Title  
+Leather RFID Wallet
+
+## Description  
+
+Protect your cards and streamline your pocket with this slim leather RFID wallet. Crafted from full-grain genuine leather, it features multiple card slots, an ID window, and a money clip.
+
+## Price  
+$39.95
+
+## Category  
+Accessories
+
+## Features  
+- Full-grain genuine leather  
+- RFID-blocking lining  
+- 6 card slots + ID window  
+- Stainless steel money clip  
+- Fits front or back pocket
+
+---
+
+## 8. Title  
+Stainless Steel Insulated Water Bottle (32 oz)
+
+## Description  
+
+Keep drinks cold for 24 hours or hot for 12 with this double-walled insulated bottle. Its sweat-proof finish and leak-proof lid make it ideal for workouts, hikes, or daily use.
+
+## Price  
+$29.99
+
+## Category  
+Health & Personal Care
+
+## Features  
+- 18/8 food-grade stainless steel  
+- Vacuum-insulated, double-walled  
+- Sweat-proof, powder-coat exterior  
+- Leak-proof screw-top lid  
+- BPA-free materials
+
+---
+
+## 9. Title  
+Hardcover Journal with Lined Pages
+
+## Description  
+
+Record your thoughts, goals, and sketches in this premium hardcover journal. Featuring 200 lightly lined ivory pages, elastic closure, and an inner pocket for loose notes.
+
+## Price  
+$15.00
+
+## Category  
+Office Products
+
+## Features  
+- 200 lined ivory pages (100 sheets)  
+- Smyth-sewn binding lays flat  
+- Elastic band closure  
+- Ribbon page marker  
+- Inner gusset pocket
+
+---
+
+## 10. Title  
+Kids’ Interactive Building Blocks Set (200 pcs)
+
+## Description  
+
+Encourage creativity and fine-motor skills with this colorful 200-piece building blocks set. Compatible with major brands, it includes wheels, windows, and rotating pieces for endless designs.
+
+## Price  
+$34.99
+
+## Category  
+Toys & Games
+
+## Features  
+- 200 durable ABS blocks  
+- Includes wheels and special pieces  
+- Compatible with leading block brands  
+- Instruction guide with 5 models  
+- Reusable storage tote bag
+
+---
